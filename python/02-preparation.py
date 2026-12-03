@@ -59,7 +59,7 @@ noms = {
     "revol_util": "utilisationcarte", "pub_rec": "incidents",
     "pub_rec_bankruptcies": "faillites", "mort_acc": "creditsimmo",
     "loan_status": "statut", "total_pymnt": "rembourse",
-    "total_rec_prncp": "capitalrembourse", "total_rec_int": "interetsperçus",
+    "total_rec_prncp": "capitalrembourse", "total_rec_int": "interetspercus",
     "recoveries": "recuperations", "collection_recovery_fee": "fraisrecouvrement",
     "out_prncp": "capitalrestant",
 }

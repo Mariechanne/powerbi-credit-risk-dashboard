@@ -1,0 +1,66 @@
+{
+  "name": "Risque de crédit LendingClub",
+  "dataColors": [
+    "#2D6A4F",
+    "#C9A227",
+    "#12263A",
+    "#74A08A",
+    "#E3C770",
+    "#8D99AE",
+    "#4E8A6E",
+    "#B8862B"
+  ],
+  "good": "#2D6A4F",
+  "neutral": "#C9A227",
+  "bad": "#C0392B",
+  "minimum": "#2D6A4F",
+  "center": "#E3C770",
+  "maximum": "#C0392B",
+  "background": "#FFFFFF",
+  "foreground": "#12263A",
+  "tableAccent": "#2D6A4F",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Georgia",
+      "fontSize": 26,
+      "color": "#12263A"
+    },
+    "title": {
+      "fontFace": "Georgia",
+      "fontSize": 12,
+      "color": "#12263A"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 11,
+      "color": "#12263A"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#4A5A60"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "transparency": 100
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ]
+      }
+    }
+  }
+}

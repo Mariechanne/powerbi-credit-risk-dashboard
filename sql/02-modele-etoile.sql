@@ -167,7 +167,7 @@ SELECT DISTINCT etat FROM prets
 WHERE etat NOT IN (SELECT etat FROM etats);
 
 -- -------------------------------------------
--- Dimension 5 : calendrier (un mois par ligne)
+-- Dimension 5 : calendrier (un jour par ligne, sans interruption)
 -- -------------------------------------------
 -- Noms des mois en français
 SET lc_time_names = 'fr_FR';
@@ -185,17 +185,22 @@ CREATE TABLE dates (
 );
 
 INSERT INTO dates
-SELECT DISTINCT
-    DATE(date),
-    YEAR(date),
-    QUARTER(date),
-    MONTH(date),
-    MONTHNAME(date),
-    CONCAT(MONTHNAME(date), ' ', YEAR(date)),
-    CASE WHEN YEAR(date) BETWEEN 2011 AND 2015 THEN 1 ELSE 0 END
-FROM prets;
+WITH RECURSIVE jours AS (
+    SELECT DATE('2007-06-01') AS jour
+    UNION ALL
+    SELECT jour + INTERVAL 1 DAY FROM jours WHERE jour < '2018-12-31'
+)
+SELECT
+    jour,
+    YEAR(jour),
+    QUARTER(jour),
+    MONTH(jour),
+    MONTHNAME(jour),
+    CONCAT(MONTHNAME(jour), ' ', YEAR(jour)),
+    CASE WHEN YEAR(jour) BETWEEN 2011 AND 2015 THEN 1 ELSE 0 END
+FROM jours;
 
-SELECT COUNT(*) AS nombre, MIN(date) AS debut, MAX(date) AS fin FROM dates;
+SELECT COUNT(*) AS jours, MIN(date) AS debut, MAX(date) AS fin FROM dates;
 
 -- -------------------------------------------
 -- Table de faits : un prêt par ligne
