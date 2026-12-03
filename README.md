@@ -289,7 +289,7 @@ powerbi-credit-risk-dashboard/
 
 ## Auteure
 
-**Melvina MEDETADJI**, étudiante en Master 1 Sciences des données pour l'économie, Université de Lille.
+**Marie Chandeste Melvina MEDETADJI MIGAN**, étudiante en Master 1 Sciences des données pour l'économie, Université de Lille.
 
 [GitHub](https://github.com/Mariechanne) · [Portfolio](https://mariechanne.github.io)
 
